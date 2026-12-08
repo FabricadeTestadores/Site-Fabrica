@@ -26,6 +26,7 @@ export default function Team() {
                 <h3>{member.name}</h3>
                 <p>{member.role || 'Integrante do projeto'}</p>
                 <div className="member-links">
+                  {member.portfolio && <ExternalLink href={member.portfolio} aria-label={`Portfólio de ${member.name} (abre em nova aba)`}>Portfólio</ExternalLink>}
                   {member.linkedin && <ExternalLink href={member.linkedin} aria-label={`LinkedIn de ${member.name} (abre em nova aba)`}>LinkedIn</ExternalLink>}
                   {member.lattes && <ExternalLink href={member.lattes} aria-label={`Currículo Lattes de ${member.name} (abre em nova aba)`}>Lattes</ExternalLink>}
                 </div>

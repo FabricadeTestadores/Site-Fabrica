@@ -681,6 +681,16 @@
                   "required": false
                 },
                 {
+                  "name": "portfolio",
+                  "label": "Portfólio",
+                  "widget": "string",
+                  "required": false,
+                  "pattern": [
+                    "^https?://[^\\s]+$",
+                    "Informe uma URL http:// ou https:// válida."
+                  ]
+                },
+                {
                   "name": "linkedin",
                   "label": "LinkedIn",
                   "widget": "string",
