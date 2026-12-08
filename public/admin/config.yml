@@ -663,6 +663,13 @@
                   "required": false
                 },
                 {
+                  "name": "ctfl",
+                  "label": "Possui certificação CTFL",
+                  "widget": "boolean",
+                  "default": false,
+                  "required": false
+                },
+                {
                   "name": "photo",
                   "label": "Foto",
                   "widget": "image",

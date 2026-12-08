@@ -55,7 +55,7 @@ export const cmsConfig = {
     ])]),
     collection('equipe','Equipe',[file('team','Integrantes e apresentação','team',[
       text('eyebrow','Chamada'),text('title','Título'),paragraph('description','Introdução'),
-      list('members','Integrantes',[text('name','Nome'),optional(text('role','Função')),image('photo','Foto'),optional(text('photoPosition','Enquadramento (ex.: center 58%)')),url('portfolio','Portfólio',false),url('linkedin','LinkedIn',false),url('lattes','Lattes',false)]),
+      list('members','Integrantes',[text('name','Nome'),optional(text('role','Função')),optional(bool('ctfl','Possui certificação CTFL')),image('photo','Foto'),optional(text('photoPosition','Enquadramento (ex.: center 58%)')),url('portfolio','Portfólio',false),url('linkedin','LinkedIn',false),url('lattes','Lattes',false)]),
     ])]),
     collection('eventos','Eventos',[
       file('upcoming','Agenda de eventos','events/upcomingEvents',[list('events','Eventos',eventFields)]),

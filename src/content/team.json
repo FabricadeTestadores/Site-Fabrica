@@ -5,6 +5,7 @@
   "members": [
     {
       "name": "Ismayle Santos",
+      "ctfl": true,
       "portfolio": "https://ismaylesantos.com.br/",
       "role": "Coordenador",
       "photo": "/ismayle-santos.webp",
@@ -14,12 +15,15 @@
     },
     {
       "name": "Pedro Henrique",
+      "portfolio": "https://github.com/pedroorocha",
+      "ctfl": true,
       "photo": "/pedro.jpeg",
       "linkedin": "https://www.linkedin.com/in/pedro-henrique-rocha-dos-santos-nonato-a71802227/",
       "lattes": "http://lattes.cnpq.br/2465649502211452"
     },
     {
       "name": "Wallison Aquino",
+      "ctfl": true,
       "portfolio": "https://wallyaq.github.io/Portfolio/",
       "photo": "/wallison.jpg",
       "linkedin": "https://www.linkedin.com/in/wallison-aquino-5ab2931aaq/",
@@ -27,6 +31,7 @@
     },
     {
       "name": "Paulo Matheus",
+      "ctfl": true,
       "portfolio": "https://github.com/paulomatheus0102",
       "photo": "/Paulo Matheus.jpeg",
       "linkedin": "https://www.linkedin.com/in/paulo-matheus-barroso-de-vasconcelos-625509301",
@@ -34,6 +39,7 @@
     },
     {
       "name": "Kayque Mateus",
+      "ctfl": true,
       "photo": "/Kayque Mateus.jpeg",
       "photoPosition": "center 58%",
       "linkedin": "https://www.linkedin.com/in/kayque-mateus-998b9b22a",

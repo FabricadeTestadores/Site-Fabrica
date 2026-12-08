@@ -23,7 +23,10 @@ export default function Team() {
                 {member.role && <span className="member-badge">{member.role}</span>}
               </div>
               <div className="member-info">
-                <h3>{member.name}</h3>
+                <div className="member-heading">
+                  <h3>{member.name}</h3>
+                  {member.ctfl && <span className="member-certification" aria-label="Certificação CTFL" title="Certified Tester Foundation Level">CTFL</span>}
+                </div>
                 <p>{member.role || 'Integrante do projeto'}</p>
                 <div className="member-links">
                   {member.portfolio && <ExternalLink href={member.portfolio} aria-label={`Portfólio de ${member.name} (abre em nova aba)`}>Portfólio</ExternalLink>}
