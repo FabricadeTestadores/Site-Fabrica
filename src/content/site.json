@@ -81,18 +81,6 @@
   ],
   "partners": [
     {
-      "name": "GREat",
-      "image": "/great.png",
-      "url": "https://www.great.ufc.br/",
-      "wide": false
-    },
-    {
-      "name": "Residência em Segurança da Informação",
-      "image": "/Residencia.png",
-      "url": "http://rsi.dc.ufc.br/",
-      "wide": true
-    },
-    {
       "name": "DETIC",
       "image": "/detic.png",
       "url": "https://www.uece.br/proplan/detic/",
