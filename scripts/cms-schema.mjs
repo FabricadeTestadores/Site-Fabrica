@@ -40,7 +40,7 @@ export const cmsConfig = {
         text('eyebrow','Chamada superior'), text('title','Título'),text('firstWord','Primeira palavra animada'),text('finalWord','Palavra final animada'), paragraph('description','Descrição'),
         text('primaryLabel','Texto do botão principal'),route('primaryLink','Destino do botão principal'),text('secondaryLabel','Texto do segundo link'),route('secondaryLink','Destino do segundo link'),
         text('imageLabel','Legenda sobre a foto'),text('caption','Legenda: primeira linha'),text('captionHighlight','Legenda: destaque'),
-        list('photos','Fotografias',[image('src','Imagem'),text('alt','Descrição acessível'),number('width','Largura original'),number('height','Altura original'),{name:'fit',label:'Enquadramento',widget:'select',options:[{label:'Fotografia',value:'default'},{label:'Captura de encontro online',value:'online'}],default:'default'}],{min:1}),
+        list('photos','Fotografias',[optional(text('label','Legenda da foto')),image('src','Imagem'),text('alt','Descrição acessível'),number('width','Largura original'),number('height','Altura original'),{name:'fit',label:'Enquadramento',widget:'select',options:[{label:'Fotografia',value:'default'},{label:'Captura de encontro online',value:'online'},{label:'Retrato completo',value:'portrait'}],default:'default'}],{min:1}),
         list('institutions','Instituições',[text('name','Nome'),image('image','Logotipo'),url('url','Site'),bool('wide','Logotipo largo')]),
       ]),
       object('about','Sobre o projeto',[

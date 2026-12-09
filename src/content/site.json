@@ -103,6 +103,12 @@
       "image": "/PROEX.png",
       "url": "https://www.uece.br/proex/",
       "wide": false
+    },
+    {
+      "name": "Bojogá",
+      "image": "/bojogar.png",
+      "url": "https://bojoga.com.br/",
+      "wide": false
     }
   ]
 }

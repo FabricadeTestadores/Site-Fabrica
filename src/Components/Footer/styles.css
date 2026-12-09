@@ -20,7 +20,7 @@
 .partners-heading{flex-shrink:0}
 .partners-heading h2{font-size:14px;font-weight:550;line-height:1.4;letter-spacing:0}
 .partners-heading p{font-size:12px;color:#c5d0d6;margin-top:4px}
-.partners-logos{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr;align-items:center;gap:24px;width:min(100%,720px);list-style:none;margin:0;padding:0}
+.partners-logos{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr 1fr;align-items:center;gap:24px;width:min(100%,720px);list-style:none;margin:0;padding:0}
 .partners-logos li{min-width:0}
 .partners-logos .partner-logo{display:flex;align-items:center;justify-content:center;min-height:56px;padding:4px;border-radius:var(--radius-sm);text-decoration:none}
 .partners-logos .partner-logo:hover,.partners-logos .partner-logo:focus-visible{background:#ffffff0a}

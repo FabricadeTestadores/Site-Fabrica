@@ -24,6 +24,7 @@
 .hero-image{width:100%;height:348px;object-fit:cover;object-position:center 65%}
 .hero-image-online{object-fit:contain;object-position:center;background:var(--secondary)}
 .image-label{position:absolute;left:28px;top:28px;background:var(--surface-primary);padding:9px 12px;font-family:var(--font-mono);font-size:9px;letter-spacing:.8px}
+.image-label-award{right:28px;font-size:8px;line-height:1.5;letter-spacing:.2px}
 .hero-visual figcaption{background:var(--secondary);color:white;display:flex;align-items:center;padding:28px;gap:24px}
 .hero-visual figcaption>div{font-size:24px;line-height:1.3;letter-spacing:-.7px}.hero-visual strong{font-weight:600}
 .figure-mark{margin-left:auto;font-size:48px;color:var(--accent);font-weight:400}

@@ -313,6 +313,12 @@
                   "widget": "list",
                   "fields": [
                     {
+                      "name": "label",
+                      "label": "Legenda da foto",
+                      "widget": "string",
+                      "required": false
+                    },
+                    {
                       "name": "src",
                       "label": "Imagem",
                       "widget": "image",
@@ -355,12 +361,16 @@
                         {
                           "label": "Captura de encontro online",
                           "value": "online"
+                        },
+                        {
+                          "label": "Retrato completo",
+                          "value": "portrait"
                         }
                       ],
                       "default": "default"
                     }
                   ],
-                  "summary": "{{fields.alt}}",
+                  "summary": "{{fields.label}}",
                   "min": 1
                 },
                 {

@@ -39,9 +39,9 @@ export default function Header() {
         <figure className="hero-visual">
           <div className="hero-image-wrap">
             <div id="hero-photo" aria-live="off">
-              <img className={`hero-image${photo.fit === 'online' ? ' hero-image-online' : ''}`} src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority="high" />
+              <img className={`hero-image${['online', 'portrait'].includes(photo.fit) ? ' hero-image-online' : ''}`} src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority="high" />
             </div>
-            <span className="image-label">{hero.imageLabel}</span>
+            <span className={`image-label${photo.label ? ' image-label-award' : ''}`}>{photo.label || hero.imageLabel}</span>
           </div>
           <figcaption><div>{hero.caption}<br /><strong>{hero.captionHighlight}</strong></div><span className="figure-mark" aria-hidden="true">↗</span></figcaption>
         </figure>

@@ -4,6 +4,14 @@
     "secondaryLabel": "Conheça o projeto",
     "photos": [
       {
+        "src": "/Premiacao.jpeg",
+        "alt": "Representantes na cerimônia do Prêmio Extensão Viva! da Universidade Estadual do Ceará, segurando certificados da premiação.",
+        "width": 1200,
+        "height": 1600,
+        "fit": "portrait",
+        "label": "2º LUGAR na Categoria de Inovação, Trabalho e Desenvolvimento Econômico do Prêmio Extensão Viva!, Universidade Estatual do Ceará"
+      },
+      {
         "src": "/Fabrica.jpeg",
         "alt": "Apresentação presencial sobre extensão universitária em uma sala de aula.",
         "width": 1200,
@@ -41,7 +49,7 @@
       }
     ],
     "primaryLink": "/eventos",
-    "description": "Formamos pessoas em testes de software e conectamos conhecimento, pesquisa e prática para construir sistemas mais confiáveis."
+    "description": "Formamos pessoas em testes de software e unimos pesquisa e prática para desenvolver competências, aplicar IA aos testes e testar sistemas que usam IA"
   },
   "about": {
     "titleEnd": "compartilhada.",
@@ -102,7 +110,7 @@
   },
   "metrics": [
     {
-      "value": "200+",
+      "value": "400+",
       "label": "pessoas impactadas"
     },
     {
@@ -110,7 +118,7 @@
       "label": "softwares impactados"
     },
     {
-      "value": "06",
+      "value": "9",
       "label": "cursos oferecidos"
     }
   ]
